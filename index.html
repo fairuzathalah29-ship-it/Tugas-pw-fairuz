@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Form Buku Tamu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="kotak">
+    <h1>Buku Tamu</h1>
+    <p class="sub">SMK Negeri 9 Medan – Pemrograman Web Dinamis</p>
+
+    <!-- Data dikirim ke bukutamu.php dengan metode POST -->
+    <form action="bukutamu.php" method="post">
+      <label for="nama">Nama</label>
+      <input type="text" id="nama" name="nama" maxlength="50" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" maxlength="80" required>
+
+      <label for="komentar">Komentar</label>
+      <textarea id="komentar" name="komentar" rows="6" maxlength="500" required></textarea>
+
+      <button type="submit">Simpan</button>
+      <a class="tautan" href="daftartamu.php">Lihat Buku Tamu</a>
+    </form>
+  </div>
+</body>
+</html>
